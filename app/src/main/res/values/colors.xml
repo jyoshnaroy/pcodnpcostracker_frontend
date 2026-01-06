@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pink_700">#C2185B</color>
+    <color name="pink_500">#FF69B4</color>
+    <color name="pink_200">#FADADD</color>
+    <color name="pink_100">#FFEBEE</color>
+    <color name="green_100">#E8F5E9</color>
+    <color name="green_500">#4CAF50</color> <!-- This was the missing color -->
+    <color name="purple_100">#F3E5F5</color>
+    <color name="blue_100">#E3F2FD</color>
+    <color name="grey_300">#E0E0E0</color>
+    <color name="grey_400">#BDBDBD</color>
+    <color name="grey_500">#9E9E9E</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

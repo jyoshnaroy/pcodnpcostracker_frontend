@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    
+    <!-- Background circle -->
+    <path
+        android:pathData="M24,24m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0"
+        android:fillColor="#FFEBEE"/>
+    
+    <!-- Capsule body - left half (red/pink) -->
+    <path
+        android:pathData="M18,18L24,18L24,30L18,30C15.79,30 14,28.21 14,26L14,22C14,19.79 15.79,18 18,18Z"
+        android:fillColor="#E91E63"/>
+    
+    <!-- Capsule body - right half (yellow) -->
+    <path
+        android:pathData="M24,18L30,18C32.21,18 34,19.79 34,22L34,26C34,28.21 32.21,30 30,30L24,30L24,18Z"
+        android:fillColor="#FFEB3B"/>
+    
+</vector>
